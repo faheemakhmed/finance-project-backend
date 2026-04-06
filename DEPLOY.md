@@ -18,7 +18,7 @@
 3. Configure:
    - **Name**: `finance-dashboard-api`
    - **Branch**: `main` (or your default branch)
-   - **Build Command**: `npm install && npx prisma generate && npm run build`
+   - **Build Command**: `npm install && npm run build`
    - **Start Command**: `npm run start`
    - **Instance Type**: Free
 
